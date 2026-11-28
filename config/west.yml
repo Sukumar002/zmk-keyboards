@@ -14,7 +14,7 @@ manifest:
 
     - name: zmk-dongle-display
       remote: sukumar
-      revision: 0647173d2c4416366454f8a2632f2b1bcd04b5dd
+      revision: 2b6299074e4d8796d446e366b1585b7e7362181b
 
   self:
     path: config
